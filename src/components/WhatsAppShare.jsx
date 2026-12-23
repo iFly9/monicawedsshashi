@@ -1,6 +1,6 @@
 
 function WhatsAppShare() {
-  const websiteUrl = " https://ifly9.github.io/monicawedsshashi/";
+  const websiteUrl = "https://monicawedsshashi.vercel.app/";
 
   const message = `❤️ Shashi & Monica ❤️
 
