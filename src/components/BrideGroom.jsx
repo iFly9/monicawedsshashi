@@ -12,7 +12,7 @@ function BrideGroom() {
       name: "Shashi Kumar",
      
       description:
-        "A dreamer who believes in building beautiful things in life and code.",
+        "A dreamer who believes in building beautiful things in life.",
       image: groomImage,
       alt: "Shashi Kumar - Groom",
       direction: -60,

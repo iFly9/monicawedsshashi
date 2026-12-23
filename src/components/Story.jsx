@@ -11,13 +11,7 @@ import {
 
 function Story() {
   const stories = [
-    {
-      icon: <FaGraduationCap />,
-      title: "School Days",
-      date: "Where It All Began",
-      description:
-        "Little glances, silent smiles, beautiful eye contacts and butterflies. A school-time friendship slowly blossomed into a love story. Those Yamaha bike rides after school and innocent moments became memories we will cherish forever.",
-    },
+   
     {
       icon: <FaHeart />,
       title: "From Friendship to Love",

@@ -6,18 +6,19 @@ function Events() {
 
   const events = [
    
+    
+    {
+      icon: <FaRing />,
+      title: "Muhurtham",
+      date: "30 December 2026",
+      time: "08:30 AM Onwards",
+      location: "Siddhi Priya Kalyana Mantappa",
+    },
      {
       icon: <FaGlassCheers />,
       title: "Reception",
       date: "30 December 2026",
-      time: "12:30 PM",
-      location: "Siddhi Priya Kalyana Mantappa",
-    },
-    {
-      icon: <FaRing />,
-      title: "Wedding Ceremony",
-      date: "30 December 2026",
-      time: "08:30 AM",
+      time: "12:30 PM Onwards",
       location: "Siddhi Priya Kalyana Mantappa",
     }
    
