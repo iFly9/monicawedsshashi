@@ -32,13 +32,13 @@ function Gallery() {
   const memories = [
     {
       image: getImage("image1"),
-      date: "05 December 2026",
+      date: "30 December 2026",
       title: "Where It All Began ❤️",
       text: "Two hearts met and a beautiful journey started."
     },
     {
       image: getImage("image2"),
-      date: "05 December 2026",
+      date: "30 December 2026",
       title: "Beautiful Conversations ☕",
       text: "Every conversation created another memory."
     },
