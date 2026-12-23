@@ -5,13 +5,7 @@ import { motion } from "framer-motion";
 function Events() {
 
   const events = [
-    {
-      icon: <FaHeart />,
-      title: "Mehendi Ceremony",
-      date: "29 December 2026",
-      time: "6:00 PM",
-      location: "Siddhi Priya Kalyana Mantappa",
-    },
+   
      {
       icon: <FaGlassCheers />,
       title: "Reception",
@@ -41,7 +35,7 @@ function Events() {
 />
 
 
-<div className="row g-4 mt-4">
+<div className="row g-4 mt-4 justify-content-center">
 
 
 {

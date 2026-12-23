@@ -10,7 +10,7 @@ function BrideGroom() {
   const profiles = [
     {
       name: "Shashi Kumar",
-      role: "Software Engineer",
+     
       description:
         "A dreamer who believes in building beautiful things in life and code.",
       image: groomImage,
@@ -19,7 +19,7 @@ function BrideGroom() {
     },
     {
       name: "Monica Hosmath",
-      role: "Software Engineer",
+     
       description:
         "A warm heart who brings love, care and happiness everywhere.",
       image: brideImage,
